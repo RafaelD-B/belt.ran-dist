@@ -73,7 +73,7 @@
 
     <figure class="shot win hero-shot">
       <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-      <picture class="on-light"><source media="(max-width: 600px)" srcset="assets/img/en/approval-light.webp" width="672" height="446" /><img src="assets/img/en/hero-light.webp" alt="belt.ran with an agent’s write request waiting for approval: “Approve agent write?” showing a DELETE on prod-pg, with Deny and Approve and run buttons, over the SQL editor and results grid" width="1280" height="700" fetchpriority="high" /></picture><picture class="on-dark"><source media="(max-width: 600px)" srcset="assets/img/en/approval.webp" width="672" height="446" /><img src="assets/img/en/hero.webp" alt="belt.ran with an agent’s write request waiting for approval: “Approve agent write?” showing a DELETE on prod-pg, with Deny and Approve and run buttons, over the SQL editor and results grid" width="1280" height="700" loading="lazy" decoding="async" /></picture>
+      <picture class="on-light"><source media="(max-width: 600px)" srcset="assets/img/en/approval-light.webp" width="672" height="415" /><img src="assets/img/en/hero-light.webp" alt="belt.ran with an agent’s write request waiting for approval: “Approve agent write?” showing a DELETE on prod-pg, with Deny and Approve and run buttons, over the SQL editor and results grid" width="1280" height="700" fetchpriority="high" /></picture><picture class="on-dark"><source media="(max-width: 600px)" srcset="assets/img/en/approval.webp" width="672" height="415" /><img src="assets/img/en/hero.webp" alt="belt.ran with an agent’s write request waiting for approval: “Approve agent write?” showing a DELETE on prod-pg, with Deny and Approve and run buttons, over the SQL editor and results grid" width="1280" height="700" loading="lazy" decoding="async" /></picture>
     </figure>
 
     <hr class="rule" />
@@ -152,13 +152,13 @@ Get-FileHash .\belt.ran-windows-setup.exe -Algorithm SHA256</code></pre>
         <h3>Approve <span class="accent">before it writes.</span></h3>
         <p>When an agent wants to change data, belt.ran stops and shows you the exact statement — with the connection, the environment and a countdown. Approve and it runs; deny, or ignore it, and it never does.</p>
       </div>
-      <figure class="shot"><img class="on-light" src="assets/img/en/approval-light.webp" alt="Approval dialog: Claude Code wants to run a DELETE on prod-pg, production, with Deny and Approve and run buttons" width="672" height="446" loading="lazy" decoding="async" /><img class="on-dark" src="assets/img/en/approval.webp" alt="Approval dialog: Claude Code wants to run a DELETE on prod-pg, production, with Deny and Approve and run buttons" width="672" height="446" loading="lazy" decoding="async" /></figure>
+      <figure class="shot"><img class="on-light" src="assets/img/en/approval-light.webp" alt="Approval dialog: Claude Code wants to run a DELETE on prod-pg, production, with Deny and Approve and run buttons" width="672" height="415" loading="lazy" decoding="async" /><img class="on-dark" src="assets/img/en/approval.webp" alt="Approval dialog: Claude Code wants to run a DELETE on prod-pg, production, with Deny and Approve and run buttons" width="672" height="415" loading="lazy" decoding="async" /></figure>
     </section>
 
     <section class="tour">
       <h3>See what it’s running — <span class="accent">and stop it.</span></h3>
       <p>While an agent query runs, a live panel shows the connection, the SQL and a timer. One click cancels it on the server.</p>
-      <figure class="shot"><img class="on-light" src="assets/img/en/live-light.webp" alt="“Agent running” panel over the results grid, showing the production connection, the SQL, a timer and a Cancel button" width="1000" height="202" loading="lazy" decoding="async" /><img class="on-dark" src="assets/img/en/live.webp" alt="“Agent running” panel over the results grid, showing the production connection, the SQL, a timer and a Cancel button" width="1000" height="202" loading="lazy" decoding="async" /></figure>
+      <figure class="shot"><img class="on-light" src="assets/img/en/live-light.webp" alt="“Agent running” panel over the results grid, showing the production connection, the SQL, a timer and a Cancel button" width="1000" height="199" loading="lazy" decoding="async" /><img class="on-dark" src="assets/img/en/live.webp" alt="“Agent running” panel over the results grid, showing the production connection, the SQL, a timer and a Cancel button" width="1000" height="199" loading="lazy" decoding="async" /></figure>
     </section>
 
     <section class="tour">
@@ -172,7 +172,7 @@ Get-FileHash .\belt.ran-windows-setup.exe -Algorithm SHA256</code></pre>
         <h3>Connect your agents <span class="accent">in one click.</span></h3>
         <p>Claude Code, Claude Desktop, Cursor and Codex: connect or disconnect with one click. Then create a Gate from a connection — start from a template (Analyst, Support, Developer), pick the databases, the write policy, the time limit and what to mask — and check “What the agent sees” before you share it.</p>
       </div>
-      <figure class="shot"><img class="on-light" src="assets/img/en/access-light.webp" alt="Editing the prod-pg Gate: the role and description the agent sees, the Production environment, and the write policy set to Writes need approval" width="640" height="491" loading="lazy" decoding="async" /><img class="on-dark" src="assets/img/en/access.webp" alt="Editing the prod-pg Gate: the role and description the agent sees, the Production environment, and the write policy set to Writes need approval" width="640" height="491" loading="lazy" decoding="async" /></figure>
+      <figure class="shot"><img class="on-light" src="assets/img/en/access-light.webp" alt="Editing the prod-pg Gate: the role and description the agent sees, the Production environment, and the write policy set to Writes need approval" width="640" height="478" loading="lazy" decoding="async" /><img class="on-dark" src="assets/img/en/access.webp" alt="Editing the prod-pg Gate: the role and description the agent sees, the Production environment, and the write policy set to Writes need approval" width="640" height="478" loading="lazy" decoding="async" /></figure>
     </section>
 
     <section class="tour">
@@ -224,7 +224,7 @@ Get-FileHash .\belt.ran-windows-setup.exe -Algorithm SHA256</code></pre>
       <div class="feat"><b>Native and light</b><p>Rust core: 38&nbsp;MB installed; a 10–15&nbsp;MB download on macOS and Windows (on Linux, the <code>.deb</code> is about 17&nbsp;MB and the AppImage about 90&nbsp;MB). No JVM, no Electron.</p></div>
       <div class="feat"><b>Streaming millions of rows</b><p>Server-side cursor, infinite scroll and real backpressure.</p></div>
       <div class="feat"><b>Visual execution plan</b><p>A graph from root to leaves: edges as thick as the rows, hot operators in color, full scans and bad estimates flagged (PostgreSQL, MySQL, SQL Server and ClickHouse).</p></div>
-      <div class="feat"><b>Notebooks and library</b><p>Notion + Git + Jupyter style docs, with versions, params and backlinks.</p></div>
+      <div class="feat"><b>History and saved queries</b><p>Every run kept (grouped by day, filter by connection or failure, full SQL preview; <kbd>⌘Y</kbd>) and a library with folders, tags, favorites and versions — in belt.ran’s own database, which your agents can read too.</p></div>
     </div>
 
     <div class="feat-hero price" style="margin-top:12px">
